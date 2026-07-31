@@ -1,0 +1,6 @@
+{
+  "name": "World Clock",
+  "description": "A minimalist world clock displaying live digital time for Manila, Boise, and New York.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
